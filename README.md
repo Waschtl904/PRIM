@@ -168,9 +168,7 @@ pre-commit install
 
 Vollständige Dokumentation verfügbar in `docs/`:
 - [Installation Guide](docs/installation.md)
-- [API Reference](docs/api.md)
 - [Algorithm Details](docs/algorithms.md)
-- [Performance Guide](docs/performance.md)
 
 ## 🤝 Beitragen
 
@@ -192,7 +190,7 @@ Dieses Projekt steht unter der MIT Lizenz - siehe [LICENSE](LICENSE) für Detail
 
 ## 📧 Kontakt
 
-**Sebastian Waschtl** - [GitHub](https://github.com/Waschtl904)
+**Sebastian Schmalnauer** - [GitHub](https://github.com/Waschtl904)
 
 ---
 
