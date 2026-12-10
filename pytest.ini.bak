@@ -1,4 +1,0 @@
-﻿[pytest]
-testpaths = tests
-addopts = --cov=prim --cov-report=html --cov-report=term-missing
-python_paths = src
